@@ -1,0 +1,1957 @@
+[
+  {
+    "name": "100x",
+    "source": {
+      "repo": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "path": "skills/100x"
+    },
+    "ref": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+    "install": "npx skills add DeadInternetStudios/100x-engineer-skill@100x",
+    "tags": [
+      "Workflow",
+      "Testing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Brief to a finished, reviewed, screenshot-proven build in one thread (needs the 100x tool).",
+    "tokens": 5312
+  },
+  {
+    "name": "animate",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/animate"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@animate",
+    "tags": [
+      "Animation",
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Builds motion in the right order: whether to animate, then curve, duration, interruption.",
+    "tokens": 3030
+  },
+  {
+    "name": "animate-expo",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/animate-expo"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@animate-expo",
+    "tags": [
+      "Animation",
+      "Mobile"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "The same motion discipline for React Native and Expo.",
+    "tokens": 4512
+  },
+  {
+    "name": "animation-performance",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/animation-performance"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@animation-performance",
+    "tags": [
+      "Animation",
+      "Performance"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Finds why an animation drops frames and keeps it composite-only.",
+    "tokens": 3500
+  },
+  {
+    "name": "animation-vocabulary",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/animation-vocabulary"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@animation-vocabulary",
+    "tags": [
+      "Animation",
+      "Design"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Names the motion effect I can only describe, so I can prompt for it.",
+    "tokens": 3341
+  },
+  {
+    "name": "apple-design",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/apple-design"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@apple-design",
+    "tags": [
+      "Design",
+      "Animation",
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Apple's fluid, physical interaction rules translated for the web.",
+    "tokens": 5713
+  },
+  {
+    "name": "architect",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/architect"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@architect",
+    "tags": [
+      "Architecture"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in.",
+    "tokens": 180
+  },
+  {
+    "name": "arena",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/arena"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@arena",
+    "tags": [
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it.",
+    "tokens": 1150
+  },
+  {
+    "name": "ask-emil",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/ask-emil"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@ask-emil",
+    "tags": [
+      "Design",
+      "Tooling"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Router that picks the right Emil skill for the situation.",
+    "tokens": 1314
+  },
+  {
+    "name": "ask-sonner",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/ask-sonner"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@ask-sonner",
+    "tags": [
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Everything about Sonner toasts, including the usual breakages.",
+    "tokens": 1832
+  },
+  {
+    "name": "automate-me",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/automate-me"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@automate-me",
+    "tags": [
+      "Workflow",
+      "Tooling"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Captures how I work into a mode skill agents follow.",
+    "tokens": 1818
+  },
+  {
+    "name": "benchmark-checklist",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/benchmark-checklist"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@benchmark-checklist",
+    "tags": [
+      "Performance",
+      "Testing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it.",
+    "tokens": 1242
+  },
+  {
+    "name": "better-accessibility",
+    "source": {
+      "repo": "https://github.com/jakubkrehel/skills",
+      "path": "skills/better-accessibility"
+    },
+    "ref": "0a657eaee0c43cbc6ec32ccb92abe9a946c972a6",
+    "install": "npx skills add jakubkrehel/skills@better-accessibility",
+    "tags": [
+      "UI",
+      "Accessibility"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Keyboard, focus, ARIA and WCAG 2.2 fixes.",
+    "tokens": 2620
+  },
+  {
+    "name": "better-colors",
+    "source": {
+      "repo": "https://github.com/jakubkrehel/skills",
+      "path": "skills/better-colors"
+    },
+    "ref": "0a657eaee0c43cbc6ec32ccb92abe9a946c972a6",
+    "install": "npx skills add jakubkrehel/skills@better-colors",
+    "tags": [
+      "Design",
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Palettes, semantic tokens and contrast checks.",
+    "tokens": 1702
+  },
+  {
+    "name": "better-interface",
+    "source": {
+      "repo": "https://github.com/jakubkrehel/skills",
+      "path": "skills/better-interface"
+    },
+    "ref": "0a657eaee0c43cbc6ec32ccb92abe9a946c972a6",
+    "install": "npx skills add jakubkrehel/skills@better-interface",
+    "tags": [
+      "UI",
+      "Design"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "One ranked report across a11y, layout, copy, type, color and motion.",
+    "tokens": 2194
+  },
+  {
+    "name": "better-layout",
+    "source": {
+      "repo": "https://github.com/jakubkrehel/skills",
+      "path": "skills/better-layout"
+    },
+    "ref": "0a657eaee0c43cbc6ec32ccb92abe9a946c972a6",
+    "install": "npx skills add jakubkrehel/skills@better-layout",
+    "tags": [
+      "UI",
+      "Design"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Layouts that hold up resized, translated or mirrored.",
+    "tokens": 1918
+  },
+  {
+    "name": "better-motion",
+    "source": {
+      "repo": "https://github.com/jakubkrehel/skills",
+      "path": "skills/better-motion"
+    },
+    "ref": "0a657eaee0c43cbc6ec32ccb92abe9a946c972a6",
+    "install": "npx skills add jakubkrehel/skills@better-motion",
+    "tags": [
+      "Animation",
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Exact values for enters, exits and shared-layout motion.",
+    "tokens": 3655
+  },
+  {
+    "name": "better-typography",
+    "source": {
+      "repo": "https://github.com/jakubkrehel/skills",
+      "path": "skills/better-typography"
+    },
+    "ref": "0a657eaee0c43cbc6ec32ccb92abe9a946c972a6",
+    "install": "npx skills add jakubkrehel/skills@better-typography",
+    "tags": [
+      "UI",
+      "Design"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Type scale, spacing, wrapping and font features.",
+    "tokens": 2877
+  },
+  {
+    "name": "better-ui",
+    "source": {
+      "repo": "https://github.com/jakubkrehel/skills",
+      "path": "skills/better-ui"
+    },
+    "ref": "0a657eaee0c43cbc6ec32ccb92abe9a946c972a6",
+    "install": "npx skills add jakubkrehel/skills@better-ui",
+    "tags": [
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Radius, optical alignment, shadows and icon states.",
+    "tokens": 1312
+  },
+  {
+    "name": "better-writing",
+    "source": {
+      "repo": "https://github.com/jakubkrehel/skills",
+      "path": "skills/better-writing"
+    },
+    "ref": "0a657eaee0c43cbc6ec32ccb92abe9a946c972a6",
+    "install": "npx skills add jakubkrehel/skills@better-writing",
+    "tags": [
+      "Writing",
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Interface copy that tells people what to do next.",
+    "tokens": 2181
+  },
+  {
+    "name": "blast-radius",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/blast-radius"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@blast-radius",
+    "tags": [
+      "Testing",
+      "Code Quality"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up.",
+    "tokens": 955
+  },
+  {
+    "name": "break-ui",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/break-ui"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@break-ui",
+    "tags": [
+      "UI",
+      "Testing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Stress-tests a component with worst-case data before users do.",
+    "tokens": 3665
+  },
+  {
+    "name": "brief-to-tasks",
+    "source": {
+      "repo": "https://github.com/julianoczkowski/designer-skills",
+      "path": "brief-to-tasks"
+    },
+    "ref": "c259656c76d9758d7ead46b0d2f125cbe84f8665",
+    "install": "npx skills add julianoczkowski/designer-skills@brief-to-tasks",
+    "tags": [
+      "Workflow",
+      "Design"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Splits a design brief into vertical, buildable slices.",
+    "tokens": 1027
+  },
+  {
+    "name": "bro",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/bro"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@bro",
+    "tags": [
+      "Writing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Restate the last message in plain human language, with no jargon.",
+    "tokens": 67
+  },
+  {
+    "name": "choreograph",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/choreograph"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@choreograph",
+    "tags": [
+      "Animation"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Makes several moving parts read as one intentional motion.",
+    "tokens": 3916
+  },
+  {
+    "name": "correct",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/correct"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@correct",
+    "tags": [
+      "Code Quality",
+      "Tooling"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Find the mistakes agents keep repeating in this repo and make each one impossible.",
+    "tokens": 620
+  },
+  {
+    "name": "create-formal-verification-skill",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/create-formal-verification-skill"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@create-formal-verification-skill",
+    "tags": [
+      "Testing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits.",
+    "tokens": 1406
+  },
+  {
+    "name": "create-verification-skill",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/create-verification-skill"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@create-verification-skill",
+    "tags": [
+      "Testing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform.",
+    "tokens": 1633
+  },
+  {
+    "name": "design-brief",
+    "source": {
+      "repo": "https://github.com/julianoczkowski/designer-skills",
+      "path": "design-brief"
+    },
+    "ref": "c259656c76d9758d7ead46b0d2f125cbe84f8665",
+    "install": "npx skills add julianoczkowski/designer-skills@design-brief",
+    "tags": [
+      "Design",
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Interviews me into a real design brief before building.",
+    "tokens": 1442
+  },
+  {
+    "name": "design-flow",
+    "source": {
+      "repo": "https://github.com/julianoczkowski/designer-skills",
+      "path": "design-flow"
+    },
+    "ref": "c259656c76d9758d7ead46b0d2f125cbe84f8665",
+    "install": "npx skills add julianoczkowski/designer-skills@design-flow",
+    "tags": [
+      "Design",
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Runs the whole designer skill set in order, brief to review.",
+    "tokens": 1840
+  },
+  {
+    "name": "design-review",
+    "source": {
+      "repo": "https://github.com/julianoczkowski/designer-skills",
+      "path": "design-review"
+    },
+    "ref": "c259656c76d9758d7ead46b0d2f125cbe84f8665",
+    "install": "npx skills add julianoczkowski/designer-skills@design-review",
+    "tags": [
+      "Design",
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Structured critique against the brief: hierarchy, consistency, a11y.",
+    "tokens": 3413
+  },
+  {
+    "name": "design-tokens",
+    "source": {
+      "repo": "https://github.com/julianoczkowski/designer-skills",
+      "path": "design-tokens"
+    },
+    "ref": "c259656c76d9758d7ead46b0d2f125cbe84f8665",
+    "install": "npx skills add julianoczkowski/designer-skills@design-tokens",
+    "tags": [
+      "Design",
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Light and dark token sets from a chosen aesthetic.",
+    "tokens": 1767
+  },
+  {
+    "name": "deslop",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "cursor-team-kit/skills/deslop"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@deslop",
+    "tags": [
+      "Code Quality"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Strips AI-generated slop from a diff.",
+    "tokens": 180
+  },
+  {
+    "name": "emil-design-eng",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/emil-design-eng"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@emil-design-eng",
+    "tags": [
+      "Design",
+      "UI",
+      "Animation"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "The invisible polish details that make an interface feel great.",
+    "tokens": 7064
+  },
+  {
+    "name": "excalidraw-diagram",
+    "source": {
+      "repo": "https://github.com/coleam00/excalidraw-diagram-skill",
+      "path": "."
+    },
+    "ref": "8646fcc9f74f38539c6cdb4c969723336a96ddcd",
+    "install": "npx skills add coleam00/excalidraw-diagram-skill",
+    "tags": [
+      "Writing",
+      "Design"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Diagrams that make an argument, as Excalidraw files.",
+    "tokens": 6120
+  },
+  {
+    "name": "figure-it-out",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/figure-it-out"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@figure-it-out",
+    "tags": [
+      "Workflow",
+      "Architecture"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away.",
+    "tokens": 1021
+  },
+  {
+    "name": "find-animation-opportunities",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/find-animation-opportunities"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@find-animation-opportunities",
+    "tags": [
+      "Animation"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Read-only scan for places that should move, and why the rest shouldn't.",
+    "tokens": 2471
+  },
+  {
+    "name": "find-skills",
+    "source": {
+      "repo": "https://github.com/vercel-labs/skills",
+      "path": "skills/find-skills"
+    },
+    "ref": "fc1cc73bceaeba2ffa1d1d8f8a0096663f504c6b",
+    "install": "npx skills add vercel-labs/skills@find-skills",
+    "tags": [
+      "Tooling"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Searches the open skills ecosystem when I need a capability.",
+    "tokens": 1368
+  },
+  {
+    "name": "frontend-design",
+    "source": {
+      "repo": "https://github.com/julianoczkowski/designer-skills",
+      "path": "frontend-design"
+    },
+    "ref": "c259656c76d9758d7ead46b0d2f125cbe84f8665",
+    "install": "npx skills add julianoczkowski/designer-skills@frontend-design",
+    "tags": [
+      "Design",
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Distinctive frontends instead of generic AI output.",
+    "tokens": 2955
+  },
+  {
+    "name": "gestures",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/gestures"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@gestures",
+    "tags": [
+      "Animation",
+      "UI",
+      "Mobile"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Drag, swipe and sheets that track the finger 1:1 and stay interruptible.",
+    "tokens": 2367
+  },
+  {
+    "name": "grill-me",
+    "source": {
+      "repo": "https://github.com/julianoczkowski/designer-skills",
+      "path": "grill-me"
+    },
+    "ref": "c259656c76d9758d7ead46b0d2f125cbe84f8665",
+    "install": "npx skills add julianoczkowski/designer-skills@grill-me",
+    "tags": [
+      "Workflow",
+      "Architecture"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Stress-tests a plan by interviewing me branch by branch.",
+    "tokens": 265
+  },
+  {
+    "name": "how",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/how"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@how",
+    "tags": [
+      "Architecture"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Code walkthroughs and 'where should this live' answers before a change.",
+    "tokens": 302
+  },
+  {
+    "name": "impeccable",
+    "source": {
+      "repo": "https://github.com/pbakaus/impeccable",
+      "path": ".agents/skills/impeccable"
+    },
+    "ref": "d94baf8aebc4a470f0e81cddcb0795d7bf4b76a8",
+    "install": "npx skills add pbakaus/impeccable@impeccable",
+    "tags": [
+      "Design",
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Design, critique and polish frontends, with a hook that catches slop.",
+    "tokens": 3208
+  },
+  {
+    "name": "improve-animations",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/improve-animations"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@improve-animations",
+    "tags": [
+      "Animation",
+      "Code Quality"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Audits all motion code and writes fix plans other agents can execute.",
+    "tokens": 2166
+  },
+  {
+    "name": "improve-codebase-architecture",
+    "source": {
+      "repo": "https://github.com/mattpocock/skills",
+      "path": "skills/engineering/improve-codebase-architecture"
+    },
+    "ref": "3744ea927a04433bce380acf70dcb4e7aa18c217",
+    "install": "npx skills add mattpocock/skills@improve-codebase-architecture",
+    "tags": [
+      "Architecture"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Finds deepening opportunities and grills through the one I pick.",
+    "tokens": 1492
+  },
+  {
+    "name": "in-your-own-words",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/in-your-own-words"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@in-your-own-words",
+    "tags": [
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Restate in your own words what you think the user's goals are and what problem they're trying to solve.",
+    "tokens": 79
+  },
+  {
+    "name": "information-architecture",
+    "source": {
+      "repo": "https://github.com/julianoczkowski/designer-skills",
+      "path": "information-architecture"
+    },
+    "ref": "c259656c76d9758d7ead46b0d2f125cbe84f8665",
+    "install": "npx skills add julianoczkowski/designer-skills@information-architecture",
+    "tags": [
+      "Design",
+      "Architecture"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Navigation, hierarchy and flows before visuals.",
+    "tokens": 1196
+  },
+  {
+    "name": "interrogate",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/interrogate"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@interrogate",
+    "tags": [
+      "Code Quality"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Adversarial, multi-model review that finds blind spots.",
+    "tokens": 578
+  },
+  {
+    "name": "ketchup",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/ketchup"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@ketchup",
+    "tags": [
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Catch the user up on what changed in this chat since their last message, in plain words and small visuals.",
+    "tokens": 1606
+  },
+  {
+    "name": "ketchup-video",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/ketchup-video"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@ketchup-video",
+    "tags": [
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it.",
+    "tokens": 972
+  },
+  {
+    "name": "learn-taste",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/learn-taste"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@learn-taste",
+    "tags": [
+      "Design",
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Turns my design corrections into durable rules instead of repeating them.",
+    "tokens": 2313
+  },
+  {
+    "name": "maintain-formal-verification-skill",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/maintain-formal-verification-skill"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@maintain-formal-verification-skill",
+    "tags": [
+      "Testing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Brings formal verification back in line after the code changes.",
+    "tokens": 1753
+  },
+  {
+    "name": "maintain-verification-skill",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/maintain-verification-skill"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@maintain-verification-skill",
+    "tags": [
+      "Testing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections.",
+    "tokens": 1230
+  },
+  {
+    "name": "make-bot-ui",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/make-bot-ui"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@make-bot-ui",
+    "tags": [
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Custom UIs that wake a Grok Bot over a webhook.",
+    "tokens": 1162
+  },
+  {
+    "name": "migrate-oxlint-config",
+    "source": {
+      "repo": "https://github.com/cloudflare/oxlint-config",
+      "path": "skills/migrate-oxlint-config"
+    },
+    "ref": "4dd1bb82e63eac925f31917f22d09a8650b26bd5",
+    "install": "npx skills add cloudflare/oxlint-config@migrate-oxlint-config",
+    "tags": [
+      "Tooling",
+      "Code Quality"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Moves a JS/TS project to Cloudflare's oxlint config, one commit per rule.",
+    "tokens": 689
+  },
+  {
+    "name": "mobile-native",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/mobile-native"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@mobile-native",
+    "tags": [
+      "Mobile",
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "The CSS and meta fixes that make a web app feel installed on a phone.",
+    "tokens": 4226
+  },
+  {
+    "name": "no-comments",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/no-comments"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@no-comments",
+    "tags": [
+      "Code Quality"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints.",
+    "tokens": 667
+  },
+  {
+    "name": "no-prose",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/no-prose"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@no-prose",
+    "tags": [
+      "Code Quality",
+      "Writing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation.",
+    "tokens": 1083
+  },
+  {
+    "name": "pick-ui-library",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/pick-ui-library"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@pick-ui-library",
+    "tags": [
+      "UI",
+      "Architecture"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "A curated answer to 'which library for this?' on the frontend.",
+    "tokens": 1182
+  },
+  {
+    "name": "poteto-help",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/poteto-help"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@poteto-help",
+    "tags": [
+      "Tooling"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Picks the right pstack skill, playbook or principle for a task.",
+    "tokens": 3990
+  },
+  {
+    "name": "poteto-mode",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/poteto-mode"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@poteto-mode",
+    "tags": [
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work.",
+    "tokens": 2810
+  },
+  {
+    "name": "principle-attack-the-premise",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-attack-the-premise"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-attack-the-premise",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Write the premise down and test it directly before you write another fix that assumes it.",
+    "tokens": 240
+  },
+  {
+    "name": "principle-boundary-discipline",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-boundary-discipline"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-boundary-discipline",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Concentrate guards at system boundaries (CLI, config, network, external APIs); trust internal types and keep business logic in pure functions.",
+    "tokens": 228
+  },
+  {
+    "name": "principle-build-the-lever",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-build-the-lever"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-build-the-lever",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Build the tool that does it or proves it (codemod, script, generator, or a skill your subagents follow) instead of working by hand.",
+    "tokens": 282
+  },
+  {
+    "name": "principle-encode-lessons-in-structure",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-encode-lessons-in-structure"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-encode-lessons-in-structure",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Encode the rule as a lint, metadata flag, runtime check, or script instead of more text.",
+    "tokens": 140
+  },
+  {
+    "name": "principle-exhaust-the-design-space",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-exhaust-the-design-space"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-exhaust-the-design-space",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Build 2-3 competing prototypes and compare side by side before committing.",
+    "tokens": 99
+  },
+  {
+    "name": "principle-experience-first",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-experience-first"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-experience-first",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Choose user delight over implementation convenience; ship fewer polished features over more rough ones.",
+    "tokens": 296
+  },
+  {
+    "name": "principle-explain-the-number",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-explain-the-number"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-explain-the-number",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Find what limits a measured number before trusting or reporting it.",
+    "tokens": 300
+  },
+  {
+    "name": "principle-fix-root-causes",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-fix-root-causes"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-fix-root-causes",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Trace each symptom to the first place things went wrong and fix it there.",
+    "tokens": 265
+  },
+  {
+    "name": "principle-foundational-thinking",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-foundational-thinking"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-foundational-thinking",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Get the data structures right so downstream code becomes obvious.",
+    "tokens": 202
+  },
+  {
+    "name": "principle-guard-the-context-window",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-guard-the-context-window"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-guard-the-context-window",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Route bulk to subagents; keep summaries in the main thread, not raw payloads.",
+    "tokens": 130
+  },
+  {
+    "name": "principle-laziness-protocol",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-laziness-protocol"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-laziness-protocol",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Bias toward deletion and the smallest change that solves the problem.",
+    "tokens": 138
+  },
+  {
+    "name": "principle-make-operations-idempotent",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-make-operations-idempotent"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-make-operations-idempotent",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Converge to the same end state regardless of partial prior runs.",
+    "tokens": 263
+  },
+  {
+    "name": "principle-migrate-callers-then-delete-legacy-apis",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-migrate-callers-then-delete-legacy-apis"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-migrate-callers-then-delete-legacy-apis",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Migrate callers and delete the old API in the same wave instead of preserving compatibility layers.",
+    "tokens": 159
+  },
+  {
+    "name": "principle-minimize-reader-load",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-minimize-reader-load"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-minimize-reader-load",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Count layers between question and answer, and hidden state in the reader's head; collapse one-caller wrappers and shrink mutable scope.",
+    "tokens": 251
+  },
+  {
+    "name": "principle-model-the-domain",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-model-the-domain"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-model-the-domain",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Model the domain when logic is stateful or branches a lot.",
+    "tokens": 259
+  },
+  {
+    "name": "principle-never-block-on-the-human",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-never-block-on-the-human"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-never-block-on-the-human",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Don't ask permission for reversible work; do it.",
+    "tokens": 228
+  },
+  {
+    "name": "principle-outcome-oriented-execution",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-outcome-oriented-execution"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-outcome-oriented-execution",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Converge on the target architecture; don't preserve smooth intermediate states with throwaway compatibility code.",
+    "tokens": 270
+  },
+  {
+    "name": "principle-prove-it-works",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-prove-it-works"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-prove-it-works",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Verify against the real artifact before calling it done.",
+    "tokens": 192
+  },
+  {
+    "name": "principle-redesign-from-first-principles",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-redesign-from-first-principles"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-redesign-from-first-principles",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Redesign from first principles when a new requirement lands.",
+    "tokens": 190
+  },
+  {
+    "name": "principle-separate-before-serializing-shared-state",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-separate-before-serializing-shared-state"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-separate-before-serializing-shared-state",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Eliminate the sharing first; serialize structurally only when one shared writer is a real invariant.",
+    "tokens": 237
+  },
+  {
+    "name": "principle-sequence-verifiable-units",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-sequence-verifiable-units"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-sequence-verifiable-units",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Break work into small units that each end in a verifiable state.",
+    "tokens": 221
+  },
+  {
+    "name": "principle-subtract-before-you-add",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-subtract-before-you-add"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-subtract-before-you-add",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Remove dead code, redundant validators, and stub references first, then build on the simpler base.",
+    "tokens": 227
+  },
+  {
+    "name": "principle-test-behavior-not-implementation",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-test-behavior-not-implementation"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-test-behavior-not-implementation",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change.",
+    "tokens": 352
+  },
+  {
+    "name": "principle-type-system-discipline",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/principle-type-system-discipline"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@principle-type-system-discipline",
+    "tags": [
+      "Principles"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Make illegal states unrepresentable and parse external data at boundaries.",
+    "tokens": 259
+  },
+  {
+    "name": "prototype",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/prototype"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@prototype",
+    "tags": [
+      "Design",
+      "UI"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Several genuinely different versions behind a live picker.",
+    "tokens": 2024
+  },
+  {
+    "name": "recall",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/recall"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@recall",
+    "tags": [
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief.",
+    "tokens": 1294
+  },
+  {
+    "name": "reflect",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/reflect"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@reflect",
+    "tags": [
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill.",
+    "tokens": 349
+  },
+  {
+    "name": "reframe",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/reframe"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@reframe",
+    "tags": [
+      "Writing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them.",
+    "tokens": 332
+  },
+  {
+    "name": "remove-animations",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/remove-animations"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@remove-animations",
+    "tags": [
+      "Animation",
+      "Performance"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Subtracts motion that makes the app feel slow.",
+    "tokens": 2889
+  },
+  {
+    "name": "review-animations",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/review-animations"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@review-animations",
+    "tags": [
+      "Animation",
+      "Code Quality"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "A strict craft-bar review of motion code.",
+    "tokens": 2077
+  },
+  {
+    "name": "setup-pstack",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/setup-pstack"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@setup-pstack",
+    "tags": [
+      "Tooling"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Chooses which models pstack uses per role and at what budget.",
+    "tokens": 2188
+  },
+  {
+    "name": "sharpen",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/sharpen"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@sharpen",
+    "tags": [
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Make a task deeper, not bigger, then rewrite the prompt.",
+    "tokens": 204
+  },
+  {
+    "name": "show-me-your-work",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/show-me-your-work"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@show-me-your-work",
+    "tags": [
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result).",
+    "tokens": 1630
+  },
+  {
+    "name": "statechart",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/statechart"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@statechart",
+    "tags": [
+      "Testing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Checks TLA+ or Lean models and draws them as Mermaid.",
+    "tokens": 3324
+  },
+  {
+    "name": "supabase",
+    "source": {
+      "repo": "https://github.com/supabase/agent-skills",
+      "path": "skills/supabase"
+    },
+    "ref": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+    "install": "npx skills add supabase/agent-skills@supabase",
+    "tags": [
+      "Data",
+      "Tooling"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Correct Supabase usage across auth, RLS, functions and debugging.",
+    "tokens": 3577
+  },
+  {
+    "name": "supabase-postgres-best-practices",
+    "source": {
+      "repo": "https://github.com/supabase/agent-skills",
+      "path": "skills/supabase-postgres-best-practices"
+    },
+    "ref": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+    "install": "npx skills add supabase/agent-skills@supabase-postgres-best-practices",
+    "tags": [
+      "Data",
+      "Architecture"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Postgres schema, RLS and query rules to load before touching a database.",
+    "tokens": 808
+  },
+  {
+    "name": "swarm",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/swarm"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@swarm",
+    "tags": [
+      "Workflow"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Fans out parallel workers and returns one report.",
+    "tokens": 680
+  },
+  {
+    "name": "tdd",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/tdd"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@tdd",
+    "tags": [
+      "Testing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Test-first only where a cheap local test target exists.",
+    "tokens": 786
+  },
+  {
+    "name": "teach",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/teach"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@teach",
+    "tags": [
+      "Writing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Explains a body of work so a person actually understands it.",
+    "tokens": 1342
+  },
+  {
+    "name": "technical-writing",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/technical-writing"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@technical-writing",
+    "tags": [
+      "Writing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax.",
+    "tokens": 1109
+  },
+  {
+    "name": "thermo-nuclear-code-quality-review",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "cursor-team-kit/skills/thermo-nuclear-code-quality-review"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@thermo-nuclear-code-quality-review",
+    "tags": [
+      "Code Quality",
+      "Architecture"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "The harshest maintainability review: abstractions, giant files, spaghetti.",
+    "tokens": 3109
+  },
+  {
+    "name": "typescript-best-practices",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/typescript-best-practices"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@typescript-best-practices",
+    "tags": [
+      "Code Quality"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "TypeScript rules loaded whenever a .ts/.tsx file is touched.",
+    "tokens": 691
+  },
+  {
+    "name": "unslop",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/unslop"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@unslop",
+    "tags": [
+      "Writing"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Cut AI tells from any writing.",
+    "tokens": 595
+  },
+  {
+    "name": "why",
+    "source": {
+      "repo": "https://github.com/cursor/plugins",
+      "path": "pstack/skills/why"
+    },
+    "ref": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+    "install": "npx skills add cursor/plugins@why",
+    "tags": [
+      "Architecture"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Cited answers to 'why does it work this way' from history and decisions.",
+    "tokens": 138
+  },
+  {
+    "name": "write-swift",
+    "source": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "path": "skills/write-swift"
+    },
+    "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "install": "npx skills add emilkowalski/skills@write-swift",
+    "tags": [
+      "Code Quality"
+    ],
+    "agents": [
+      "claude",
+      "codex"
+    ],
+    "why": "Modern Swift 6: concurrency, value types, API design.",
+    "tokens": 10694
+  }
+]
